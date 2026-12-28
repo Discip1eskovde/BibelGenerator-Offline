@@ -1,14 +1,28 @@
-
 {
-  "name": "bibelgenerator-offline",
-  "version": "1.0.0",
-  "description": "BibelGenerator Offline - Skapa bilder av bibelord lokalt.",
+  "name": "service-manager",
+  "version": "2.0.0",
+  "description": "Service Manager - Skapa bilder av bibelord lokalt.",
+  "type": "module",
   "scripts": {
-    "start": "npx serve .",
+    "start": "bash START_MAC.command",
     "build": "node build.js",
-    "lint": "echo 'Inga fel hittades'"
+    "test": "node tools/test.mjs",
+    "fetch-bibles": "node tools/fetch-bibles.mjs"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/noto-naskh-arabic": "^6.0.0",
+    "@fontsource/playfair-display": "^6.0.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^0.460.0",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^3.4.19"
+  }
 }

@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply m-0 bg-night text-ink antialiased; font-family: Inter, sans-serif; color-scheme: dark; }
+  input[type='range'], input[type='checkbox'] { accent-color: #e8b265; }
+  :focus-visible { @apply outline outline-2 outline-offset-1 outline-accent; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { @apply rounded-full bg-hover; }
+}
+
+@layer components {
+  .btn { @apply inline-flex h-9 shrink-0 items-center justify-center gap-2 rounded-lg px-3 text-[13px] font-medium transition-colors disabled:cursor-default disabled:opacity-40; }
+  .btn-soft { @apply bg-raised text-ink hover:bg-hover; }
+  .btn-quiet { @apply text-muted hover:bg-raised hover:text-ink; }
+  .btn-primary { @apply bg-accent font-semibold text-accent-ink hover:bg-accent-strong; }
+  .icon-btn { @apply inline-flex shrink-0 items-center justify-center rounded-md p-1.5 text-faint transition-colors hover:bg-hover hover:text-ink; }
+  .field { @apply w-full min-w-0 rounded-lg border border-line bg-raised px-3 py-2 text-sm text-ink outline-none transition-colors placeholder:text-faint hover:border-hover focus:border-accent; }
+  .label { @apply text-xs font-semibold text-muted; }
+  .row { @apply rounded-lg transition-colors hover:bg-raised; }
+  .row-on { @apply bg-accent/15 hover:bg-accent/20; }
+  .seg { @apply inline-flex shrink-0 rounded-lg bg-raised p-0.5; }
+  .seg > button { @apply h-8 rounded-md px-3 text-[13px] font-medium text-muted transition-colors hover:text-ink; }
+  .seg > button.on { @apply bg-hover text-ink shadow-sm; }
+  .sheet { @apply border-line bg-surface shadow-2xl shadow-black/60; }
+}
+
+.tip-flash { animation: tip-flash 0.7s ease-in-out 3; border-radius: 10px; }
+@keyframes tip-flash { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 3px #e8b265; } }

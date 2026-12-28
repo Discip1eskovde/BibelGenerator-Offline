@@ -1,76 +1,55 @@
 
 ---
 
-# BibelGenerator Offline 📖✨
+# Service Manager 📖✨
 
-**BibelGenerator Offline** är en modern, webbaserad applikation byggd med React, TypeScript och Tailwind CSS. Den är speciellt framtagen för församlingar, predikanter och kreatörer som enkelt vill generera vackra, anpassningsbara bilder av bibelverser (för t.ex. sociala medier eller projektion) samt kasta/presentera verser live på en extern skärm eller projektor – helt offline med lokala XML-dataset.
+**Service Manager** är en modern, webbaserad applikation byggd med React, TypeScript och Tailwind CSS. Den är speciellt framtagen för församlingar, predikanter och kreatörer som enkelt vill generera vackra, anpassningsbara bilder av bibelverser (för t.ex. sociala medier eller projektion) samt kasta/presentera verser live på en extern skärm eller projektor – helt offline med lokala XML-dataset.
 
 ---
 
 ## 🚀 Huvudfunktioner
 
-* **Helt Offline-baserad:** Kräver inga externa API-anrop för bibeltexterna. Läs in egna XML-biblar direkt via mappen.
-* **Stöd för flera översättningar (Parallel-view):** Jämför och visa två olika bibelöversättningar samtidigt på samma bild.
-* **Live Cast & Presentation:** Kasta direktsända bibelverser till en extra skärm eller projektor med stöd för fullskärmsläge och flerskärmshantering (via Screen Details API).
-* **Avancerad bildredigering & Design:**
-* Byt bildformat (4:5 för Instagram/Facebook, 16:9 för presentationer/skärmar, 1:1 för kvadratiska inlägg).
-* Anpassa positioner (X/Y-led) och textstorlekar dynamiskt.
-* Välj bland färdiga bakgrundsmallar (natur, rymd, hav etc.) eller ladda upp egna bakgrundsbilder.
+* **Inbyggda biblar:** 6 svenska, 6 arabiska och 5 engelska översättningar (`bibles/`). Egna XML-filer kan importeras under *Design*.
+* **En eller två texter:** knapparna *1+2 / 1 / 2* längst ner (eller tangenten `,`).
+* **Snabbsök:** börja skriva `joh 3 16`, `ps 23`, `1 kor 13:4-7` eller `يو ٣ ١٦`.
+* **Live:** förhandsgranskning (stäng av *Visa direkt*), kö inför mötet, historik, svart skärm, dölj text.
+* **Projektorfönster:** *Kasta till skärm*, klicka i fönstret för helskärm. Klickern fungerar även där.
+* **Helt offline:** typsnitt, bakgrunder och biblar ligger i projektet.
 
+## 🎵 Lovsång och körschema
 
-* **Automatisk sparande (Presets):** Dina designval sparas automatiskt i webbläsarens `localStorage`.
-* **Export:** Spara ner färdiga högupplösta PNG-bilder med ett klick.
+* Fliken **Service**: skapa ett möte, lägg till bibelord och sånger, dra för att ordna. **Exportera** sparar mötet med dess sånger i en fil som kan öppnas på en annan dator.
+* Varje sång har sin egen design (panelen **Design** när sången är vald).
+* Fliken **Lovsång**: dra och släpp JSON-, PDF-, HTML- eller textfiler var som helst i fönstret. Med en AI-agent: kopiera instruktionen under **ⓘ**, ge den till agenten tillsammans med PDF:en och släpp `sanger.json` i fönstret. Numrerade sånger i en PDF delas upp, refränger känns igen och långa strofer delas i flera bilder. Tips finns under **ⓘ**.
+* **Redigera**: text, strofer, ordning, textstorlek, språken sida vid sida, egen bakgrund. Allt sparas automatiskt. En tom rad delar en strof i två bilder.
+* **Körschema**: lägg sånger och bibelord i ordning före mötet och tryck sedan bara **Nästa** (eller klickern). Strofer kan väljas för just det mötet.
+* Sångerna sparas i webbläsaren på den datorn. Använd alltid samma webbläsare, och tryck **Säkerhetskopiera** då och då.
 
----
+## 📦 Starta
 
-## 🛠️ Teknikstack
+* **Windows:** dubbelklicka på `START_WINDOWS.bat`
+* **Mac:** dubbelklicka på `START_MAC.command`. Om macOS blockerar filen efter nedladdning: högerklicka → *Öppna* (eller *Systeminställningar → Integritet och säkerhet → Öppna ändå*).
 
-* **Frontend:** React 19, TypeScript, Tailwind CSS
-* **Ikoner:** Lucide React
-* **Kompilering i webbläsare:** Babel Standalone (möjliggör körning direkt via statiska filer)
-* **Lokal Server:** Inbyggda skript för enkel lokal körning (Node.js eller PowerShell HTTP-lyssnare).
+## ⌨️ Kortkommandon
 
----
+| Tangent | Gör |
+| --- | --- |
+| Mellanslag / PageDown / PageUp (klicker) | Nästa / förra vers på skärmen |
+| ← → ↑ ↓ | Bläddra |
+| Enter | Visa vald vers |
+| `B` eller `.` | Svart skärm |
+| Esc | Dölj text |
+| `,` | Växla en/två texter |
+| Ctrl/⌘ + ↑↓ | Föregående/nästa i kön |
 
-## 📦 Installation & Kom igång
+## 🛠️ Utveckling
 
-1. **Klona repot eller ladda ner som ZIP:**
-```bash
-git clone https://github.com/DITT-ANVÄNDARNAMN/bibelgenerator-offline.git
-cd bibelgenerator-offline
+Efter ändringar i koden: `npm install`, sedan `npm run build` (skapar `dist/`, som ska sparas i git) och `npm test`.
 
-```
+## 📖 Bibeltexterna
 
+Hämtade från https://github.com/Beblia/Holy-Bible-XML-Format med `npm run fetch-bibles`. Många översättningar (t.ex. NKJV, NIV, ESV, NLT, Bibel 2000, Folkbibeln) är upphovsrättsskyddade av sina utgivare – kontrollera församlingens licens innan ni sprider filerna vidare.
 
-2. **Starta programmet:**
-* **Alternativ A (Windows - Enklast):**
-Dubbelklicka på filen `START_WINDOWS.bat` (eller kör via kommandoformatet). Den startar en lokal server automatiskt och öppnar webbläsaren åt dig.
-* **Alternativ B (Node.js):**
-```bash
-npm install
-npm start
-
-```
-
-
-* **Alternativ C (Manuell filöppning):**
-Du kan även öppna `STARTA_HÄR.html` eller `index.html` direkt i en modern webbläsare (som Google Chrome eller Microsoft Edge). *Obs: För full funktionalitet vid filinläsning rekommenderas att köra via en lokal server.*
-
-
-
----
-
-## 📖 Hur man använder programmet
-
-1. Klicka på **"Ladda in XML-biblar"** i sidofältet.
-2. Välj din mapp med dina bibel-XML-filer.
-3. Välj önskad bok, kapitel och vers i rullistorna.
-4. Anpassa design, översättningar och bakgrund efter tycke.
-5. Klicka på **"Kasta till skärm"** för presentation eller **"Spara bild"** för att ladda ner resultatet som PNG!
-
----
-Länk till biblen i 200+ språk och 1000+ versioner i XML format:  
-https://github.com/Beblia/Holy-Bible-XML-Format
 ## 📄 Licens
 
 Detta projekt är öppen källkod och tillgängligt under [ISC-licensen](https://www.google.com/search?q=LICENSE).

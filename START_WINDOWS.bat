@@ -1,11 +1,11 @@
 @echo off
 setlocal
-title BibelGenerator Server
+title Service Manager
 
 cd /d "%~dp0"
 
 echo ====================================================
-echo           BIBELGENERATOR OFFLINE
+echo           SERVICE MANAGER
 echo ====================================================
 echo.
 echo  Startar servern...

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Service Manager - Presentation</title>
+  <link rel="stylesheet" href="dist/app.css">
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
+    canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+    #front { transition: opacity .18s linear; }
+    #hint { position: absolute; left: 50%; bottom: 6%; transform: translateX(-50%); padding: 14px 28px; border-radius: 16px;
+      background: #e8b265; color: #1b1307; font: 600 18px Inter, sans-serif; white-space: nowrap; }
+    body.fullscreen #hint { display: none; }
+    body:not(.fullscreen) { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <canvas id="back"></canvas>
+  <canvas id="front"></canvas>
+  <div id="hint">Klicka (eller tryck F) för helskärm</div>
+  <script src="dist/present.js"></script>
+</body>
+</html>

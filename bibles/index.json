@@ -1,0 +1,104 @@
+[
+ {
+  "id": "SFB15",
+  "lang": "sv",
+  "name": "Folkbibeln 2015",
+  "short": "SFB15"
+ },
+ {
+  "id": "B2000",
+  "lang": "sv",
+  "name": "Bibel 2000",
+  "short": "B2000"
+ },
+ {
+  "id": "SFB98",
+  "lang": "sv",
+  "name": "Folkbibeln 1998",
+  "short": "SFB98"
+ },
+ {
+  "id": "NUB",
+  "lang": "sv",
+  "name": "nuBibeln",
+  "short": "NUB"
+ },
+ {
+  "id": "SV1917",
+  "lang": "sv",
+  "name": "1917 års översättning",
+  "short": "1917"
+ },
+ {
+  "id": "KXII",
+  "lang": "sv",
+  "name": "Karl XII (1873)",
+  "short": "K XII"
+ },
+ {
+  "id": "AVD",
+  "lang": "ar",
+  "name": "فان دايك (AVD)",
+  "short": "AVD"
+ },
+ {
+  "id": "KEH",
+  "lang": "ar",
+  "name": "كتاب الحياة (KEH)",
+  "short": "KEH"
+ },
+ {
+  "id": "ERV-AR",
+  "lang": "ar",
+  "name": "المبسطة (ERV)",
+  "short": "ERV"
+ },
+ {
+  "id": "GNA",
+  "lang": "ar",
+  "name": "المشتركة (GNA)",
+  "short": "GNA"
+ },
+ {
+  "id": "JAB",
+  "lang": "ar",
+  "name": "اليسوعية",
+  "short": "JAB"
+ },
+ {
+  "id": "SAB",
+  "lang": "ar",
+  "name": "الشريف (SAB)",
+  "short": "SAB"
+ },
+ {
+  "id": "NKJV",
+  "lang": "en",
+  "name": "New King James Version",
+  "short": "NKJV"
+ },
+ {
+  "id": "NIV",
+  "lang": "en",
+  "name": "New International Version",
+  "short": "NIV"
+ },
+ {
+  "id": "ESV",
+  "lang": "en",
+  "name": "English Standard Version",
+  "short": "ESV"
+ },
+ {
+  "id": "KJV",
+  "lang": "en",
+  "name": "King James Version",
+  "short": "KJV"
+ },
+ {
+  "id": "NLT",
+  "lang": "en",
+  "name": "New Living Translation",
+  "short": "NLT"
+ }
+]
